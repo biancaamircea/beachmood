@@ -1,0 +1,44 @@
+:root {
+  font-family: "Work Sans", system-ui, sans-serif;
+  color: #124e59;
+  background: #f7f4ec;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  display: grid;
+  align-content: center;
+}
+
+main {
+  width: min(42rem, 84vw);
+  margin: auto;
+  padding: clamp(2rem, 5vw, 4rem) 0;
+  border-top: 4px solid #197784;
+}
+
+h1 {
+  margin: 0;
+  font: normal clamp(3rem, 12vw, 6rem)/1.1 Georgia, serif;
+  letter-spacing: -0.055em;
+}
+
+p {
+  max-width: 32rem;
+  margin: 1.5rem 0 2rem;
+  font-size: clamp(1.1rem, 3vw, 1.45rem);
+  line-height: 1.55;
+}
+
+a {
+  display: inline-block;
+  color: inherit;
+  font-weight: 650;
+  text-underline-offset: 0.3em;
+  line-height: 1.7;
+}
+
+a:hover, a:focus-visible {
+  color: #006975;
+}

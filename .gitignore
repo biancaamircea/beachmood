@@ -1,0 +1,14 @@
+node_modules/
+.angular/
+dist/
+out-tsc/
+.firebase/
+firebase-debug*.log
+.env
+.env.*
+!.env.example
+*-firebase-adminsdk-*.json
+service-account*.json
+serviceAccount*.json
+.DS_Store
+Thumbs.db
