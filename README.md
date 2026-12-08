@@ -17,9 +17,9 @@ npm start
 
 Deschide <http://localhost:4200>. Pentru a verifica dacă aplicația se compilează pentru distribuție, rulează `npm run build`.
 
-## Ce conține primul commit
+## Structura proiectului
 
-- `src/` conține pagina de start Angular, cu o legătură către zona litoralului pe OpenStreetMap.
+- `src/` conține pagina de start Angular, cu o hartă interactivă ArcGIS centrată pe litoral. Harta de bază folosește serviciul Esri World Imagery, iar SDK-ul se încarcă de pe js.arcgis.com și necesită internet.
 - `docs/` păstrează exportul documentației M0. Echipa actualizează documentația în Docmost.
 - `angular.json`, `tsconfig.app.json` și fișierele npm configurează compilarea și pornirea aplicației.
 
@@ -27,6 +27,6 @@ Deschide <http://localhost:4200>. Pentru a verifica dacă aplicația se compilea
 
 - [ ] Creăm proiectul Firebase și configurăm Cloud Firestore. Verificăm citirea unui document de test din colecția `beaches`.
 - [ ] Alegem o sursă GIS pentru localizarea plajelor. Notăm sursa, condițiile de utilizare și metoda de verificare a coordonatelor.
-- [ ] Configurăm harta în aplicație și verificăm centrarea pe litoralul județului Constanța. În M0 am propus ArcGIS Maps SDK for JavaScript.
+- [x] Adăugăm harta de bază cu ArcGIS Maps SDK for JavaScript și configurăm zona Năvodari–Vama Veche.
 
 Planul pentru etapele următoare include filtrarea după preferințe, detalii pentru fiecare plajă, autentificare cu Firebase Authentication, favorite și recenzii.

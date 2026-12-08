@@ -42,3 +42,6 @@ a {
 a:hover, a:focus-visible {
   color: #006975;
 }
+
+main { width: min(66rem, 92vw); }
+.coastal-map { width: 100%; height: clamp(24rem, 59vh, 42rem); }
