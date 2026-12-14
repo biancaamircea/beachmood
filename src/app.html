@@ -1,27 +1,236 @@
-<main>
-<section>
-<header><b>≋ Beach<span>Mood</span></b><small>{{status()}}</small></header>
-@if(selected();as b){
-<button (click)="selected.set(null)">← Înapoi la rezultate</button>
-<h1>{{b.name}}</h1>
-<strong>{{b.locality}} · {{b.beachType}}</strong>
-<p>{{b.description}}</p>
-<h3>Atmosferă și facilități</h3>
-@for(t of b.tags;track t){<em>{{t}}</em>} @empty {<p>Fără informații disponibile.</p>}
-<p>Coordonate GPS · {{b.latitude}}, {{b.longitude}}</p>
-<button (click)="reset()">Vezi tot litoralul</button>
-} @else {
-<h1>Alege-ți plaja</h1>
-<input type="search" aria-label="Caută plajă sau localitate" placeholder="Caută plajă sau localitate…" [value]="query()" (input)="search($any($event.target).value)">
-<details open><summary>Filtre · {{filters().length}}</summary>
-@for(f of options;track f){<button class="chip" [attr.aria-pressed]="filters().includes(f)" (click)="toggle(f)">{{f}}</button>}
-</details>
-<header><strong aria-live="polite">{{results().length}} {{results().length===1?'plajă':'plaje'}}</strong><button (click)="reset()">Resetează</button></header>
-@for(b of results();track b){
-<button class="card" (click)="select(b)"><i>☀</i><div>{{b.name}}<sub>{{b.locality}} · {{b.beachType}}</sub></div>↗</button>
-} @empty {<p>Nicio plajă de afișat. Verifică sursa datelor sau resetează filtrele.</p>}
-}
-</section>
-<article><div #mapPanel aria-label="Harta litoralului din județul Constanța"></div>
-@if(message()){<aside role="status">{{message()}}</aside>}</article>
+<main [class.full]="collapsed()">
+  <section>
+    <header>
+      <b>≋ Beach<span>Mood</span></b
+      ><small>{{local?'Demo local':'Firebase'}}</small>
+    </header>
+    <nav>
+      @if(user();as u){
+      <span>{{u.email}}</span>
+      <button (click)="logout()">Ieșire</button>
+      <button
+        (click)="onlySaved.set(!onlySaved());selected.set(null)"
+        [attr.aria-pressed]="onlySaved()"
+      >
+        ♡ Favorite · {{favorites().length}}
+      </button>
+      @if(u.admin){<button (click)="edit(editor)">＋ Plajă</button>}
+      }@else{<button class="primary" (click)="account.showModal()">
+        {{local?'Testează un rol':'Intră în cont'}}</button
+      >} @if(local && user()?.admin){<button (click)="restore()">
+        Refă demo</button
+      >}
+    </nav>
+    @if(error()){
+    <p role="alert">
+      {{error()}} <button (click)="reload()">Reîncearcă</button>
+    </p>
+    } @if(selected();as b){
+    <button (click)="selected.set(null)">← Înapoi la rezultate</button>
+    <h1>{{b.name}}</h1>
+    <strong>{{b.locality}} · {{b.beachType}}</strong>
+    @if(local){<small>Exemplu · date și coordonate aproximative</small>}
+    <p>{{b.description||'Descriere indisponibilă'}}</p>
+    @if(user()){<button
+      class="primary"
+      [disabled]="busy()"
+      (click)="favorite(b)"
+    >
+      {{favorites().includes(b.id)?'♥ Elimină din favorite':'♡ Adaugă la
+      favorite'}}</button
+    >} @else{<button class="chip" (click)="account.showModal()">
+      ♡ Salvează în cont</button
+    >} @if(user()?.admin){<button (click)="edit(editor,b)">Editează</button
+    ><button (click)="deactivate(b)">Dezactivează</button>}
+    <h3>Atmosferă și facilități</h3>
+    @for(t of b.tags;track t){<em>{{t}}</em>} @empty {
+    <p>Fără informații disponibile.</p>
+    }
+    <p>Coordonate GPS · {{b.latitude}}, {{b.longitude}}</p>
+    <button (click)="reset()">Vezi tot litoralul</button>
+    <h3>Recenzii · {{rating(b)}}</h3>
+    @if(user()){
+    <form #rf (submit)="$event.preventDefault();review(b,rf)">
+      <select name="rating" aria-label="Notă">
+        @for(n of [5,4,3,2,1];track n){
+        <option [value]="n">{{n}} / 5</option>
+        }
+      </select>
+      <textarea
+        name="text"
+        required
+        maxlength="500"
+        placeholder="Cum a fost la plajă?"
+        aria-label="Recenzie"
+      ></textarea>
+      <button class="primary" [disabled]="busy()">Publică recenzia</button>
+    </form>
+    }@else{<button (click)="account.showModal()">
+      Intră în cont pentru a scrie o recenzie</button
+    >} @for(r of comments(b);track r.id){
+    <p class="review">
+      ★ {{r.rating}} · {{r.text}} @if(user()?.admin){<button
+        (click)="hide(r.id)"
+      >
+        Ascunde</button
+      >}
+    </p>
+    } } @else {
+    <h1>Alege-ți plaja</h1>
+    <input
+      type="search"
+      aria-label="Caută plajă sau localitate"
+      placeholder="Caută plajă sau localitate…"
+      [value]="query()"
+      (input)="search($any($event.target).value)"
+    />
+    <details open>
+      <summary>Filtre · {{filters().length}}</summary>
+      @for(f of options;track f){<button
+        class="chip"
+        [attr.aria-pressed]="filters().includes(f)"
+        (click)="toggle(f)"
+      >
+        {{f}}</button
+      >}
+    </details>
+    <header>
+      <strong aria-live="polite"
+        >{{results().length}} {{results().length===1?'plajă':'plaje'}}</strong
+      ><button (click)="reset()">Resetează</button>
+    </header>
+    @for(b of results();track b){
+    <button class="card" (click)="select(b)">
+      <i>☀</i>
+      <div>
+        {{b.name}}<sub>{{b.locality}} · {{b.beachType}}</sub
+        ><sub>{{rating(b)}}</sub>
+      </div>
+      ↗
+    </button>
+    } @empty {
+    <p>Nicio plajă de afișat. Verifică sursa datelor sau resetează filtrele.</p>
+    } }
+  </section>
+  <article>
+    <div #mapPanel aria-label="Harta litoralului din județul Constanța"></div>
+    @if(message()){
+    <aside role="status">{{message()}}</aside>
+    }
+    <footer>
+      <button (click)="streets.set(!streets())">
+        {{streets()?'Satelit':'Străzi'}}</button
+      ><button (click)="collapsed.set(!collapsed())">
+        {{collapsed()?'Arată lista':'Doar harta'}}
+      </button>
+    </footer>
+  </article>
 </main>
+<dialog #account (close)="loginForm.reset();error.set('')">
+  <button class="close" (click)="account.close()">Închide</button>
+  <h2>{{local?'Demo local':register()?'Creează cont':'Conectare'}}</h2>
+  @if(local){
+  <p>
+    Roluri simulate, fără parole. Modificările sunt comune pe acest browser și
+    nu ajung în Firebase.
+  </p>
+  <button class="primary" (click)="simulate(false);account.close()">
+    Utilizator
+  </button>
+  <button (click)="simulate(true);account.close()">Administrator</button>
+  }
+  <form
+    #loginForm
+    [hidden]="local"
+    (submit)="$event.preventDefault();login(email.value,password.value,account)"
+  >
+    <label
+      >Email<input #email type="email" required autocomplete="email"
+    /></label>
+    <label
+      >Parolă<input
+        #password
+        type="password"
+        minlength="6"
+        required
+        [autocomplete]="register()?'new-password':'current-password'"
+    /></label>
+    <button class="primary" [disabled]="busy()">
+      {{register()?'Înregistrare':'Conectare'}}
+    </button>
+    <button type="button" (click)="register.set(!register())">
+      {{register()?'Am deja cont':'Creează cont'}}
+    </button>
+  </form>
+  <p role="alert">{{error()}}</p>
+</dialog>
+<dialog #editor (close)="draft.set(null)">
+  <button class="close" (click)="editor.close()">Închide</button>
+  @if(draft();as b){
+  <h2>{{b.id?'Editare':'Plajă nouă'}}</h2>
+  <form #ef (submit)="$event.preventDefault();save(ef,editor)">
+    <label
+      >Nume<input required maxlength="100" name="name" [value]="b.name"
+    /></label>
+    <label
+      >Localitate<input
+        required
+        maxlength="100"
+        name="locality"
+        [value]="b.locality"
+    /></label>
+    <label
+      >Latitudine<input
+        type="number"
+        step="any"
+        min="-90"
+        max="90"
+        required
+        name="latitude"
+        [value]="b.latitude"
+    /></label>
+    <label
+      >Longitudine<input
+        type="number"
+        step="any"
+        min="-180"
+        max="180"
+        required
+        name="longitude"
+        [value]="b.longitude"
+    /></label>
+    <label
+      >Descriere<textarea
+        name="description"
+        maxlength="1500"
+        [value]="b.description"
+      ></textarea>
+    </label>
+    <label
+      >Tip<select name="type">
+        @for(t of options.slice(0,3);track t){
+        <option [selected]="t===b.beachType">{{t}}</option>
+        }
+      </select></label
+    >
+    <label
+      >Atmosferă<select name="tag">
+        <option value="">Necunoscută</option>
+        @for(t of options.slice(3,5);track t){
+        <option [selected]="b.tags.includes(t)">{{t}}</option>
+        }
+      </select></label
+    >
+    @for(t of options.slice(5);track t){<label class="check"
+      ><input
+        type="checkbox"
+        name="tag"
+        [value]="t"
+        [checked]="b.tags.includes(t)"
+      />{{t}}</label
+    >}
+    <p role="alert">{{error()}}</p>
+    <button class="primary" [disabled]="busy()">Salvează</button>
+  </form>
+  }
+</dialog>

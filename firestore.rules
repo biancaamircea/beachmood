@@ -1,0 +1,46 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  function signed(){return request.auth != null;}
+  function owner(uid){return signed() && uid==request.auth.uid;}
+  function admin(){return signed() && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role=='admin';}
+  function active(id){return id is string && get(/databases/$(database)/documents/beaches/$(id)).data.active==true;}
+  match /users/{uid}{
+    allow get: if owner(uid);
+    allow create: if owner(uid) && request.resource.data.keys().hasOnly(['email','role','displayName','createdAt'])
+      && request.resource.data.role=='user' && request.resource.data.email==request.auth.token.email
+      && request.resource.data.displayName=='' && request.resource.data.createdAt==request.time;
+  }
+  match /beaches/{id}{
+    allow read: if resource.data.active==true || admin();
+    function valid(b){return b.name is string && b.name.size()>0 && b.name.size()<=100
+      && b.locality is string && b.locality.size()>0 && b.locality.size()<=100
+      && b.latitude is number && b.latitude>=-90 && b.latitude<=90
+      && b.longitude is number && b.longitude>=-180 && b.longitude<=180
+      && b.description is string && b.description.size()<=1500 && b.active is bool
+      && b.beachType in ['Amenajată','Parțial amenajată','Sălbatică'];}
+    allow create,update: if admin() && valid(request.resource.data);
+  }
+  match /facilities/{id}{
+    allow read: if true;
+    allow create,update: if admin() && request.resource.data.beachId is string
+      && getAfter(/databases/$(database)/documents/beaches/$(request.resource.data.beachId)).data.active==true;
+  }
+  match /favorites/{id}{
+    allow read,delete: if owner(resource.data.userId);
+    allow create: if owner(request.resource.data.userId)
+      && request.resource.data.keys().hasOnly(['userId','beachId','createdAt'])
+      && id==request.auth.uid+'_'+request.resource.data.beachId
+      && active(request.resource.data.beachId) && request.resource.data.createdAt==request.time;
+  }
+  match /reviews/{id}{
+    allow read: if resource.data.status=='published';
+    function valid(r){return owner(r.userId) && active(r.beachId) && r.rating is int && r.rating>=1 && r.rating<=5
+      && r.text is string && r.text.size()<=500 && r.text.matches('.*[^\\s].*|[\\s\\S]*[^\\s][\\s\\S]*')
+      && r.createdAt==request.time && r.status=='published'
+      && r.keys().hasOnly(['userId','beachId','rating','text','status','createdAt']);}
+    allow create: if valid(request.resource.data);
+    allow update: if admin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status']) && request.resource.data.status=='hidden';
+  }
+ }
+}
