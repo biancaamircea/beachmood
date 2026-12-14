@@ -1,0 +1,1267 @@
+[
+  {
+    "key": "plaja-modern",
+    "name": "Plaja Modern",
+    "locality": "Constanța",
+    "latitude": 44.18064,
+    "longitude": 28.65782,
+    "kind": "plajă",
+    "coordinateKind": "reper cartografic",
+    "description": "Plajă urbană din apropierea Portului Tomis.",
+    "source": "https://mapcarta.com/33097534",
+    "facilities": {
+      "toilets": true,
+      "sunbeds": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/modern"
+  },
+  {
+    "key": "plaja-trei-papuci",
+    "name": "Plaja Trei Papuci",
+    "locality": "Constanța",
+    "latitude": 44.19555,
+    "longitude": 28.65768,
+    "kind": "plajă",
+    "coordinateKind": "reper cartografic",
+    "description": "Plajă din municipiul Constanța, la nord de Plaja Modern.",
+    "source": "https://mapcarta.com/W389683790"
+  },
+  {
+    "key": "plaja-belona",
+    "name": "Plaja Belona",
+    "locality": "Eforie Nord",
+    "latitude": 44.06159,
+    "longitude": 28.64038,
+    "kind": "plajă",
+    "coordinateKind": "reper cartografic",
+    "description": "Plajă din Eforie Nord, cu sectoare cu șezlonguri și spațiu pentru prosoape.",
+    "source": "https://mapcarta.com/N4959485408",
+    "beachType": "parțial amenajată",
+    "facilities": {
+      "sunbeds": true,
+      "umbrellas": true
+    },
+    "facilitiesSource": "https://belona.ro/plaja-belona-eforie-nord-ghid/",
+    "facilitiesScope": "În sezon, pe porțiunea amenajată."
+  },
+  {
+    "key": "plaja-costinesti",
+    "name": "Plaja Costinești",
+    "locality": "Costinești",
+    "latitude": 43.95096,
+    "longitude": 28.63914,
+    "kind": "plajă",
+    "coordinateKind": "reper cartografic",
+    "description": "Plajă cunoscută și ca Plaja Tineretului.",
+    "source": "https://mapcarta.com/W1411131515"
+  },
+  {
+    "key": "plaja-de-nudisti-costinesti",
+    "name": "Plaja de nudiști Costinești",
+    "locality": "Costinești",
+    "latitude": 43.96222,
+    "longitude": 28.64806,
+    "kind": "plajă",
+    "coordinateKind": "reper cartografic",
+    "description": "Sector de plajă folosit tradițional pentru naturism, cu denumire neoficială.",
+    "source": "https://mapcarta.com/W32534053"
+  },
+  {
+    "key": "plaja-mandala",
+    "name": "Plaja Mandala",
+    "locality": "Neptun",
+    "latitude": 43.86484,
+    "longitude": 28.60558,
+    "kind": "plajă",
+    "coordinateKind": "reper cartografic",
+    "description": "Plajă de naturism din zona lacului Neptun II.",
+    "source": "https://mapcarta.com/N14349895857"
+  },
+  {
+    "key": "plaja-jupiter",
+    "name": "Plaja Jupiter",
+    "locality": "Jupiter",
+    "latitude": 43.86124,
+    "longitude": 28.60734,
+    "kind": "plajă",
+    "coordinateKind": "reper cartografic",
+    "description": "Plajă din stațiunea Jupiter, în zona lacului Tismana.",
+    "source": "https://mapcarta.com/W32534117"
+  },
+  {
+    "key": "plaja-2-mai",
+    "name": "Plaja 2 Mai",
+    "locality": "2 Mai",
+    "latitude": 43.7865,
+    "longitude": 28.5807,
+    "kind": "plajă",
+    "coordinateKind": "reper cartografic",
+    "description": "Plajă din satul 2 Mai, comuna Limanu.",
+    "source": "https://mapcarta.com/W32534091",
+    "facilities": {
+      "sunbeds": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/plaja-2-mai"
+  },
+  {
+    "key": "plaja-mangalia",
+    "name": "Plaja Mangalia",
+    "locality": "Mangalia",
+    "latitude": 43.811033,
+    "longitude": 28.5865457,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Mangalia, pe litoralul din zona Mangalia.",
+    "source": "https://www.beachatlas.com/mangalia-2",
+    "facilities": {
+      "toilets": true,
+      "sunbeds": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/mangalia-2"
+  },
+  {
+    "key": "vega-beach",
+    "name": "Vega Beach",
+    "locality": "Mamaia",
+    "latitude": 44.2574118,
+    "longitude": 28.6216532,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Vega Beach, pe litoralul din zona Mamaia.",
+    "source": "https://www.beachatlas.com/vega",
+    "facilities": {
+      "showers": true,
+      "sunbeds": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/vega"
+  },
+  {
+    "key": "plaja-debarcader",
+    "name": "Plaja Debarcader",
+    "locality": "Eforie Nord",
+    "latitude": 44.0683388,
+    "longitude": 28.6396559,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Debarcader, pe litoralul din zona Eforie Nord.",
+    "source": "https://www.beachatlas.com/plaja-debarcader",
+    "facilities": {
+      "toilets": true,
+      "sunbeds": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/plaja-debarcader"
+  },
+  {
+    "key": "plaja-la-steaguri",
+    "name": "Plaja La Steaguri",
+    "locality": "Neptun",
+    "latitude": 43.8665069,
+    "longitude": 28.605566,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja La Steaguri, pe litoralul din zona Neptun.",
+    "source": "https://www.beachatlas.com/plaja-la-steaguri"
+  },
+  {
+    "key": "banana-beach",
+    "name": "Banana Beach",
+    "locality": "Cordon Venus–Saturn",
+    "latitude": 43.8360228,
+    "longitude": 28.5901493,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Banana Beach, pe litoralul din zona Cordon Venus–Saturn.",
+    "source": "https://www.beachatlas.com/banana-3",
+    "musicLevel": "cu muzică",
+    "facilities": {
+      "toilets": true,
+      "showers": true,
+      "sunbeds": true,
+      "umbrellas": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/banana-3"
+  },
+  {
+    "key": "plaja-diana",
+    "name": "Plaja Diana",
+    "locality": "Saturn",
+    "latitude": 43.8241547,
+    "longitude": 28.5892575,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Diana, pe litoralul din zona Saturn.",
+    "source": "https://www.beachatlas.com/diana-saturn",
+    "facilities": {
+      "sunbeds": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/diana-saturn"
+  },
+  {
+    "key": "plaja-eforie-sud",
+    "name": "Plaja Eforie Sud",
+    "locality": "Eforie Sud",
+    "latitude": 44.0384701,
+    "longitude": 28.650548,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Eforie Sud, pe litoralul din zona Eforie Sud.",
+    "source": "https://www.beachatlas.com/eforie-sud-2",
+    "facilities": {
+      "sunbeds": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/eforie-sud-2"
+  },
+  {
+    "key": "ingrid-beach",
+    "name": "Ingrid Beach",
+    "locality": "Eforie Nord",
+    "latitude": 44.0588188,
+    "longitude": 28.6409981,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Ingrid Beach, pe litoralul din zona Eforie Nord.",
+    "source": "https://www.beachatlas.com/ingrid"
+  },
+  {
+    "key": "plaja-cap-midia",
+    "name": "Plaja Cap Midia",
+    "locality": "Capul Midia",
+    "latitude": 44.342412,
+    "longitude": 28.6891799,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Cap Midia, pe litoralul din zona Capul Midia.",
+    "source": "https://www.beachatlas.com/plaja-cap-midia"
+  },
+  {
+    "key": "plaja-navodari",
+    "name": "Plaja Năvodari",
+    "locality": "Năvodari",
+    "latitude": 44.3158811,
+    "longitude": 28.6338518,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Năvodari, pe litoralul din zona Năvodari.",
+    "source": "https://www.beachatlas.com/plaja-navodari",
+    "musicLevel": "cu muzică"
+  },
+  {
+    "key": "plaja-tuzla",
+    "name": "Plaja Tuzla",
+    "locality": "Tuzla",
+    "latitude": 43.999534,
+    "longitude": 28.6625175,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Tuzla, pe litoralul din zona Tuzla.",
+    "source": "https://www.beachatlas.com/plaja-tuzla",
+    "beachType": "sălbatică"
+  },
+  {
+    "key": "relax-beach-mamaia",
+    "name": "Relax Beach Mamaia",
+    "locality": "Mamaia",
+    "latitude": 44.2363506,
+    "longitude": 28.6264311,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Relax Beach Mamaia, pe litoralul din zona Mamaia.",
+    "source": "https://www.beachatlas.com/relax-mamaia",
+    "facilities": {
+      "toilets": true,
+      "sunbeds": true,
+      "umbrellas": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/relax-mamaia"
+  },
+  {
+    "key": "aloha-beach",
+    "name": "Aloha Beach",
+    "locality": "Constanța",
+    "latitude": 44.1890926,
+    "longitude": 28.6548133,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Aloha Beach, pe litoralul din zona Constanța.",
+    "source": "https://www.beachatlas.com/aloha"
+  },
+  {
+    "key": "boeme-beach",
+    "name": "Boeme Beach",
+    "locality": "Cordon Eforie Nord–Eforie Sud",
+    "latitude": 44.0508672,
+    "longitude": 28.6436852,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Boeme Beach, pe litoralul din zona Cordon Eforie Nord–Eforie Sud.",
+    "source": "https://www.beachatlas.com/boeme",
+    "facilities": {
+      "sunbeds": true,
+      "umbrellas": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/boeme"
+  },
+  {
+    "key": "kudos-beach",
+    "name": "Kudos Beach",
+    "locality": "Mamaia",
+    "latitude": 44.2638137,
+    "longitude": 28.620993,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Sector de plajă cu nisip și scoici din nordul stațiunii Mamaia.",
+    "source": "https://www.beachatlas.com/kudos",
+    "facilities": {
+      "sunbeds": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/kudos"
+  },
+  {
+    "key": "plaja-la-hamace",
+    "name": "Plaja La Hamace",
+    "locality": "Eforie Nord",
+    "latitude": 44.0547151,
+    "longitude": 28.6416122,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja La Hamace, pe litoralul din zona Eforie Nord.",
+    "source": "https://www.beachatlas.com/plaja-la-hamace",
+    "facilities": {
+      "sunbeds": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/plaja-la-hamace"
+  },
+  {
+    "key": "plaja-neptun-olimp",
+    "name": "Plaja Neptun–Olimp",
+    "locality": "Neptun–Olimp",
+    "latitude": 43.8771614,
+    "longitude": 28.6061873,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Neptun–Olimp, pe litoralul din zona Neptun–Olimp.",
+    "source": "https://www.beachatlas.com/plaja-neptun-olimp",
+    "facilities": {
+      "sunbeds": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/plaja-neptun-olimp"
+  },
+  {
+    "key": "plaja-venus",
+    "name": "Plaja Venus",
+    "locality": "Venus",
+    "latitude": 43.8402196,
+    "longitude": 28.5908916,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Venus, pe litoralul din zona Venus.",
+    "source": "https://www.beachatlas.com/plaja-venus",
+    "facilities": {
+      "toilets": true,
+      "showers": true,
+      "sunbeds": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/plaja-venus"
+  },
+  {
+    "key": "reyna-beach",
+    "name": "Reyna Beach",
+    "locality": "Constanța",
+    "latitude": 44.2103027,
+    "longitude": 28.652394,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plajă cu nisip situată în zona Delfinariu din Constanța.",
+    "source": "https://www.beachatlas.com/reyna",
+    "facilities": {
+      "toilets": true,
+      "showers": true,
+      "sunbeds": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/reyna"
+  },
+  {
+    "key": "plaja-vama-veche",
+    "name": "Plaja Vama Veche",
+    "locality": "Vama Veche",
+    "latitude": 43.75328,
+    "longitude": 28.5751963,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Vama Veche, pe litoralul din zona Vama Veche.",
+    "source": "https://www.beachatlas.com/vama-veche-2",
+    "facilities": {
+      "sunbeds": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/vama-veche-2"
+  },
+  {
+    "key": "aza-beach",
+    "name": "Aza Beach",
+    "locality": "Mamaia Nord",
+    "latitude": 44.276306,
+    "longitude": 28.62161,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Aza Beach, pe litoralul din zona Mamaia Nord.",
+    "source": "https://www.beachatlas.com/aza"
+  },
+  {
+    "key": "plaja-olimp",
+    "name": "Plaja Olimp",
+    "locality": "Olimp",
+    "latitude": 43.885983,
+    "longitude": 28.6102819,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Olimp, pe litoralul din zona Olimp.",
+    "source": "https://www.beachatlas.com/olimp-2",
+    "facilities": {
+      "toilets": true,
+      "sunbeds": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/olimp-2"
+  },
+  {
+    "key": "plaja-la-baldachine",
+    "name": "Plaja La Baldachine",
+    "locality": "Vama Veche",
+    "latitude": 43.7525984,
+    "longitude": 28.5754006,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja La Baldachine, pe litoralul din zona Vama Veche.",
+    "source": "https://www.beachatlas.com/plaja-la-baldachine"
+  },
+  {
+    "key": "plaja-tataia",
+    "name": "Plaja Tataia",
+    "locality": "Constanța",
+    "latitude": 44.2096176,
+    "longitude": 28.6509069,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Tataia, pe litoralul din zona Constanța.",
+    "source": "https://www.beachatlas.com/plaja-tataia-plaja-faleza-nord"
+  },
+  {
+    "key": "tiki-beach",
+    "name": "Tiki Beach",
+    "locality": "Năvodari",
+    "latitude": 44.2876921,
+    "longitude": 28.6235127,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Tiki Beach, pe litoralul din zona Năvodari.",
+    "source": "https://www.beachatlas.com/tiki-2"
+  },
+  {
+    "key": "pacha-beach-belona",
+    "name": "Pacha Beach Belona",
+    "locality": "Eforie Nord",
+    "latitude": 44.0599829,
+    "longitude": 28.6409082,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Pacha Beach Belona, pe litoralul din zona Eforie Nord.",
+    "source": "https://www.beachatlas.com/pacha-belona",
+    "facilities": {
+      "sunbeds": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/pacha-belona"
+  },
+  {
+    "key": "plaja-flora",
+    "name": "Plaja Flora",
+    "locality": "Mamaia",
+    "latitude": 44.2290001,
+    "longitude": 28.6294484,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Flora, pe litoralul din zona Mamaia.",
+    "source": "https://www.beachatlas.com/plaja-flora",
+    "facilities": {
+      "sunbeds": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/plaja-flora"
+  },
+  {
+    "key": "rainbow-beach",
+    "name": "Rainbow Beach",
+    "locality": "Năvodari",
+    "latitude": 44.3158094,
+    "longitude": 28.6338378,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Rainbow Beach, pe litoralul din zona Năvodari.",
+    "source": "https://www.beachatlas.com/rainbow-4",
+    "facilities": {
+      "toilets": true,
+      "bar": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/rainbow-4"
+  },
+  {
+    "key": "roma-beach",
+    "name": "Roma Beach",
+    "locality": "Mamaia Nord",
+    "latitude": 44.2798654,
+    "longitude": 28.622033,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Roma Beach, pe litoralul din zona Mamaia Nord.",
+    "source": "https://www.beachatlas.com/roma-2",
+    "musicLevel": "cu muzică",
+    "facilities": {
+      "sunbeds": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/roma-2"
+  },
+  {
+    "key": "saigon-beach",
+    "name": "Saigon Beach",
+    "locality": "Eforie Nord",
+    "latitude": 44.0608731,
+    "longitude": 28.640293,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Saigon Beach, pe litoralul din zona Eforie Nord.",
+    "source": "https://www.beachatlas.com/saigon"
+  },
+  {
+    "key": "plaja-adras",
+    "name": "Plaja Adras",
+    "locality": "Saturn",
+    "latitude": 43.8322067,
+    "longitude": 28.5904481,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Adras, pe litoralul din zona Saturn.",
+    "source": "https://www.beachatlas.com/plaja-adras",
+    "facilities": {
+      "sunbeds": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/plaja-adras"
+  },
+  {
+    "key": "plaja-ale-beach",
+    "name": "Plaja Ale Beach",
+    "locality": "Năvodari",
+    "latitude": 44.3092217,
+    "longitude": 28.629774,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Ale Beach, pe litoralul din zona Năvodari.",
+    "source": "https://www.beachatlas.com/plaja-ale",
+    "facilities": {
+      "sunbeds": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/plaja-ale"
+  },
+  {
+    "key": "sunshine-beach",
+    "name": "Sunshine Beach",
+    "locality": "Năvodari",
+    "latitude": 44.305095,
+    "longitude": 28.6285697,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Sunshine Beach, pe litoralul din zona Năvodari.",
+    "source": "https://www.beachatlas.com/sunshine"
+  },
+  {
+    "key": "bavaria-beach",
+    "name": "Bavaria Beach",
+    "locality": "Eforie Nord",
+    "latitude": 44.056318,
+    "longitude": 28.6413859,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Bavaria Beach, pe litoralul din zona Eforie Nord.",
+    "source": "https://www.beachatlas.com/bavaria-2"
+  },
+  {
+    "key": "plaja-agigea",
+    "name": "Plaja Agigea",
+    "locality": "Agigea",
+    "latitude": 44.0837587,
+    "longitude": 28.643367,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Agigea, pe litoralul din zona Agigea.",
+    "source": "https://www.beachatlas.com/plaja-agigea",
+    "beachType": "parțial amenajată",
+    "facilities": {
+      "sunbeds": true,
+      "restaurant": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/plaja-agigea"
+  },
+  {
+    "key": "plaja-iaki",
+    "name": "Plaja Iaki",
+    "locality": "Mamaia",
+    "latitude": 44.2439895,
+    "longitude": 28.6240261,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Sector de plajă din centrul stațiunii Mamaia, asociat hotelului Iaki.",
+    "source": "https://www.beachatlas.com/iaki",
+    "musicLevel": "cu muzică"
+  },
+  {
+    "key": "plaja-ariadna",
+    "name": "Plaja Ariadna",
+    "locality": "Constanța",
+    "latitude": 44.2020354,
+    "longitude": 28.6539109,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plajă din Constanța cu scoici și baruri pe plajă.",
+    "source": "https://www.beachatlas.com/plaja-ariadna",
+    "facilities": {
+      "sunbeds": true,
+      "bar": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/plaja-ariadna"
+  },
+  {
+    "key": "plaja-blanco",
+    "name": "Plaja Blanco",
+    "locality": "Mamaia",
+    "latitude": 44.2407308,
+    "longitude": 28.625116,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Blanco, pe litoralul din zona Mamaia.",
+    "source": "https://www.beachatlas.com/plaja-blanco"
+  },
+  {
+    "key": "plaja-de-nudisti-vama-veche",
+    "name": "Plaja de nudiști Vama Veche",
+    "locality": "Vama Veche",
+    "latitude": 43.7571459,
+    "longitude": 28.5742636,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja de nudiști Vama Veche, pe litoralul din zona Vama Veche.",
+    "source": "https://www.beachatlas.com/nudist-2",
+    "facilities": {
+      "toilets": true
+    },
+    "facilitiesSource": "https://www.beachatlas.com/nudist-2"
+  },
+  {
+    "key": "habibi-beach-mamaia",
+    "name": "Habibi Beach Mamaia",
+    "locality": "Mamaia",
+    "latitude": 44.24187,
+    "longitude": 28.62381,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Habibi Beach Mamaia, pe litoralul din zona Mamaia.",
+    "source": "https://mapcarta.com/N2963157252"
+  },
+  {
+    "key": "celsius-beach",
+    "name": "Celsius Beach",
+    "locality": "Mamaia",
+    "latitude": 44.24299,
+    "longitude": 28.62444,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Celsius Beach, pe litoralul din zona Mamaia.",
+    "source": "https://mapcarta.com/33097524"
+  },
+  {
+    "key": "crush-beach",
+    "name": "Crush Beach",
+    "locality": "Mamaia",
+    "latitude": 44.23742,
+    "longitude": 28.62525,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Crush Beach, pe litoralul din zona Mamaia.",
+    "source": "https://mapcarta.com/N2963203571"
+  },
+  {
+    "key": "plaja-chituc",
+    "name": "Plaja Chituc",
+    "locality": "Grindul Chituc",
+    "latitude": 44.49751,
+    "longitude": 28.8416,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Chituc, pe litoralul din zona Grindul Chituc.",
+    "source": "https://mapcarta.com/W563466553"
+  },
+  {
+    "key": "plaja-gura-buhazului",
+    "name": "Plaja Gura Buhazului",
+    "locality": "Corbu",
+    "latitude": 44.40812,
+    "longitude": 28.74441,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Gura Buhazului, pe litoralul din zona Corbu.",
+    "source": "https://mapcarta.com/W563394154"
+  },
+  {
+    "key": "plaja-vadu",
+    "name": "Plaja Vadu",
+    "locality": "Zona Vadu",
+    "latitude": 44.45042,
+    "longitude": 28.79033,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Vadu, pe litoralul din zona Zona Vadu.",
+    "source": "https://mapcarta.com/W84977538"
+  },
+  {
+    "key": "myrtos-beach",
+    "name": "Myrtos Beach",
+    "locality": "Mamaia",
+    "latitude": 44.23089,
+    "longitude": 28.629,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Myrtos Beach, pe litoralul din zona Mamaia.",
+    "source": "https://mapcarta.com/33097516"
+  },
+  {
+    "key": "plaja-midia",
+    "name": "Plaja Midia",
+    "locality": "Corbu",
+    "latitude": 44.3576,
+    "longitude": 28.69898,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Midia, pe litoralul din zona Corbu.",
+    "source": "https://mapcarta.com/W88002653"
+  },
+  {
+    "key": "oha-beach",
+    "name": "Oha Beach",
+    "locality": "Mamaia Nord",
+    "latitude": 44.27686,
+    "longitude": 28.62227,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Oha Beach, pe litoralul din zona Mamaia Nord.",
+    "source": "https://mapcarta.com/33097520"
+  },
+  {
+    "key": "rapana-beach",
+    "name": "Rapana Beach",
+    "locality": "Năvodari",
+    "latitude": 44.29928,
+    "longitude": 28.62662,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Rapana Beach, pe litoralul din zona Năvodari.",
+    "source": "https://mapcarta.com/33097522"
+  },
+  {
+    "key": "psy-beach",
+    "name": "Psy Beach",
+    "locality": "Mamaia",
+    "latitude": 44.2714,
+    "longitude": 28.62195,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Psy Beach, pe litoralul din zona Mamaia.",
+    "source": "https://mapcarta.com/33097518"
+  },
+  {
+    "key": "plaja-23-august",
+    "name": "Plaja 23 August",
+    "locality": "Zona Costinești–23 August",
+    "latitude": 43.91922,
+    "longitude": 28.62656,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja 23 August, pe litoralul din zona Zona Costinești–23 August.",
+    "source": "https://mapcarta.com/W32534060"
+  },
+  {
+    "key": "acapulco-beach",
+    "name": "Acapulco Beach",
+    "locality": "Eforie Nord",
+    "latitude": 44.07076,
+    "longitude": 28.63961,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Acapulco Beach, pe litoralul din zona Eforie Nord.",
+    "source": "https://mapcarta.com/N4959422589"
+  },
+  {
+    "key": "plaja-azur",
+    "name": "Plaja Azur",
+    "locality": "Cordon Eforie Nord–Eforie Sud",
+    "latitude": 44.0499,
+    "longitude": 28.64422,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Azur, pe litoralul din zona Cordon Eforie Nord–Eforie Sud.",
+    "source": "https://mapcarta.com/N4853209508"
+  },
+  {
+    "key": "plaja-edighiol",
+    "name": "Plaja Edighiol",
+    "locality": "Săcele",
+    "latitude": 44.54657,
+    "longitude": 28.88438,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Edighiol, pe litoralul din zona Săcele.",
+    "source": "https://mapcarta.com/W563464525"
+  },
+  {
+    "key": "plaja-saturn",
+    "name": "Plaja Saturn",
+    "locality": "Saturn",
+    "latitude": 43.82676,
+    "longitude": 28.59141,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Saturn, pe litoralul din zona Saturn.",
+    "source": "https://mapcarta.com/W32534106"
+  },
+  {
+    "key": "plaja-corsa",
+    "name": "Plaja Corsa",
+    "locality": "Mangalia",
+    "latitude": 43.81283,
+    "longitude": 28.58661,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Corsa, pe litoralul din zona Mangalia.",
+    "source": "https://mapcarta.com/N5873712649"
+  },
+  {
+    "key": "plaja-saturn-venus",
+    "name": "Plaja Saturn - Venus",
+    "locality": "Cordon Venus–Saturn",
+    "latitude": 43.83604,
+    "longitude": 28.59247,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Saturn - Venus, pe litoralul din zona Cordon Venus–Saturn.",
+    "source": "https://mapcarta.com/W32534041"
+  },
+  {
+    "key": "plaja-cupidon",
+    "name": "Plaja Cupidon",
+    "locality": "Saturn",
+    "latitude": 43.82647,
+    "longitude": 28.59054,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Cupidon, pe litoralul din zona Saturn.",
+    "source": "https://mapcarta.com/N5873782618"
+  },
+  {
+    "key": "plaja-eminescu",
+    "name": "Plaja Eminescu",
+    "locality": "Mangalia",
+    "latitude": 43.8148,
+    "longitude": 28.58817,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Eminescu, pe litoralul din zona Mangalia.",
+    "source": "https://mapcarta.com/N5873734888"
+  },
+  {
+    "key": "cochilia",
+    "name": "Cochilia",
+    "locality": "Tuzla",
+    "latitude": 44.00188,
+    "longitude": 28.66227,
+    "kind": "plajă/sector turistic",
+    "coordinateKind": "reper cartografic",
+    "description": "Cochilia, pe litoralul din zona Tuzla.",
+    "source": "https://mapcarta.com/W849430210"
+  },
+  {
+    "key": "plaja-corbu",
+    "name": "Plaja Corbu",
+    "locality": "Corbu",
+    "latitude": 44.3745,
+    "longitude": 28.7087,
+    "kind": "plajă",
+    "coordinateKind": "reper cartografic",
+    "description": "Plaja Corbu, pe litoralul din zona Corbu.",
+    "source": "https://destinatie-romania.ro/obiective/plaja-corbu/",
+    "beachType": "sălbatică"
+  },
+  {
+    "key": "marina-regia-beach",
+    "name": "Marina Regia Beach",
+    "locality": "Mamaia Nord",
+    "latitude": 44.28622174,
+    "longitude": 28.62365462,
+    "kind": "sector de plajă",
+    "coordinateKind": "începutul transectului de monitorizare a plajei",
+    "description": "Marina Regia Beach, pe litoralul din zona Mamaia Nord.",
+    "source": "https://www.mmediu.ro/app/webroot/uploads/files/Studiu_raport_MSFD-2024.pdf#page=219"
+  },
+  {
+    "key": "plaja-malibu",
+    "name": "Plaja Malibu",
+    "locality": "Mamaia",
+    "latitude": 44.21927122,
+    "longitude": 28.63917068,
+    "kind": "sector de plajă",
+    "coordinateKind": "începutul transectului de monitorizare a plajei",
+    "description": "Plaja Malibu, pe litoralul din zona Mamaia.",
+    "source": "https://www.mmediu.ro/app/webroot/uploads/files/Studiu_raport_MSFD-2024.pdf#page=219"
+  },
+  {
+    "key": "delfin-navodari-i-tabara-delfin",
+    "name": "Năvodari – zona Tabăra Delfin",
+    "locality": "Năvodari",
+    "latitude": 44.316629,
+    "longitude": 28.634653,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Tabăra Delfin”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "DELFIN NAVODARI I TABARA DELFIN"
+  },
+  {
+    "key": "plaja-navodari-ii-hanul-piratilor",
+    "name": "Năvodari – zona Hanul Piraților",
+    "locality": "Năvodari",
+    "latitude": 44.287855,
+    "longitude": 28.624265,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Hanul Piraților”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "PLAJA NAVODARI II HANUL PIRATILOR"
+  },
+  {
+    "key": "plaja-navodari-iii-zona-i-camping-marina-surf",
+    "name": "Năvodari – zona Camping Marina Surf",
+    "locality": "Năvodari",
+    "latitude": 44.285828,
+    "longitude": 28.624027,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Camping Marina Surf”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "PLAJA NAVODARI III ZONA I CAMPING MARINA SURF"
+  },
+  {
+    "key": "plaja-navodari-iii-zona-ii-perla-majestic",
+    "name": "Năvodari – zona Perla Majestic",
+    "locality": "Năvodari",
+    "latitude": 44.279858,
+    "longitude": 28.623218,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Perla Majestic”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "PLAJA NAVODARI III ZONA II PERLA MAJESTIC"
+  },
+  {
+    "key": "plaja-navodari-iv-zona-1-popas-ii-mamaia",
+    "name": "Năvodari – zona Popas II Mamaia",
+    "locality": "Năvodari",
+    "latitude": 44.278571,
+    "longitude": 28.623093,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Popas II Mamaia”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "PLAJA NAVODARI IV ZONA 1 POPAS II MAMAIA"
+  },
+  {
+    "key": "plaja-navodari-iv-zona-2-camping-pescaresc",
+    "name": "Năvodari – zona Camping Pescăresc",
+    "locality": "Năvodari",
+    "latitude": 44.274228,
+    "longitude": 28.622847,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Camping Pescăresc”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "PLAJA NAVODARI IV ZONA 2 CAMPING PESCARESC"
+  },
+  {
+    "key": "plaja-mamaia-i-zona-1-tabara-turist",
+    "name": "Mamaia – zona Tabăra Turist",
+    "locality": "Mamaia",
+    "latitude": 44.267478,
+    "longitude": 28.622962,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Tabăra Turist”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "PLAJA MAMAIA I ZONA 1 TABARA TURIST"
+  },
+  {
+    "key": "plaja-mamaia-i-zona-2-enigma",
+    "name": "Mamaia – zona Enigma",
+    "locality": "Mamaia",
+    "latitude": 44.265782,
+    "longitude": 28.62294,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Enigma”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "PLAJA MAMAIA I ZONA 2 ENIGMA"
+  },
+  {
+    "key": "plaja-mamaia-ii-estival",
+    "name": "Mamaia – zona Estival",
+    "locality": "Mamaia",
+    "latitude": 44.259832,
+    "longitude": 28.623445,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Estival”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "PLAJA MAMAIA II ESTIVAL"
+  },
+  {
+    "key": "plaja-mamaia-iv-rex",
+    "name": "Mamaia – zona Rex",
+    "locality": "Mamaia",
+    "latitude": 44.248412,
+    "longitude": 28.625835,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Rex”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "PLAJA MAMAIA IV REX"
+  },
+  {
+    "key": "plaja-mamaia-v-castel",
+    "name": "Mamaia – zona Castel",
+    "locality": "Mamaia",
+    "latitude": 44.238762,
+    "longitude": 28.628508,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Castel”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "PLAJA MAMAIA V CASTEL"
+  },
+  {
+    "key": "plaja-mamaia-vi-cazino",
+    "name": "Mamaia – zona Cazino",
+    "locality": "Mamaia",
+    "latitude": 44.236206,
+    "longitude": 28.630025,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Cazino”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "PLAJA MAMAIA VI CAZINO"
+  },
+  {
+    "key": "plaja-mamaia-vii-perla",
+    "name": "Mamaia – zona Perla",
+    "locality": "Mamaia",
+    "latitude": 44.222543,
+    "longitude": 28.635767,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Perla”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "PLAJA MAMAIA VII PERLA"
+  },
+  {
+    "key": "mamaia-viii-aurora",
+    "name": "Mamaia – zona Aurora",
+    "locality": "Mamaia",
+    "latitude": 44.224288,
+    "longitude": 28.633635,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Aurora”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "MAMAIA VIII AURORA"
+  },
+  {
+    "key": "cordon-eforie-n-eforie-s-ii-tabara-luminita",
+    "name": "Cordon Eforie Nord–Eforie Sud – zona Tabăra Luminița",
+    "locality": "Cordon Eforie Nord–Eforie Sud",
+    "latitude": 44.05388,
+    "longitude": 28.642685,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Tabăra Luminița”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "CORDON EFORIE N EFORIE S II TABARA LUMINITA"
+  },
+  {
+    "key": "eforie-sud-i-splendid-beach",
+    "name": "Eforie Sud – zona Splendid Beach",
+    "locality": "Eforie Sud",
+    "latitude": 44.035235,
+    "longitude": 28.652914,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Splendid Beach”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "EFORIE SUD I SPLENDID BEACH"
+  },
+  {
+    "key": "eforie-sud-ii-cazino",
+    "name": "Eforie Sud – zona Cazino",
+    "locality": "Eforie Sud",
+    "latitude": 44.028158,
+    "longitude": 28.656871,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Cazino”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "EFORIE SUD II CAZINO"
+  },
+  {
+    "key": "costinesti-ii-forum",
+    "name": "Costinești – zona Forum",
+    "locality": "Costinești",
+    "latitude": 43.945851,
+    "longitude": 28.638218,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Forum”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "COSTINESTI II FORUM"
+  },
+  {
+    "key": "olimp-i-pescarie",
+    "name": "Olimp – zona Pescărie",
+    "locality": "Olimp",
+    "latitude": 43.8988,
+    "longitude": 28.614,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Pescărie”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "OLIMP I PESCARIE"
+  },
+  {
+    "key": "olimp-ii-zona-1-piscina-oltenia",
+    "name": "Olimp – zona Piscina Oltenia",
+    "locality": "Olimp",
+    "latitude": 43.8881,
+    "longitude": 28.6109,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Piscina Oltenia”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "OLIMP II ZONA 1 Piscina Oltenia"
+  },
+  {
+    "key": "jupiter-1-braseria-delfinul",
+    "name": "Jupiter – zona Braseria Delfinul",
+    "locality": "Jupiter",
+    "latitude": 43.860296,
+    "longitude": 28.607041,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Braseria Delfinul”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "JUPITER 1 BRASERIA DELFINUL"
+  },
+  {
+    "key": "jupiter-2-complex-cometa",
+    "name": "Jupiter – zona Complex Cometa",
+    "locality": "Jupiter",
+    "latitude": 43.856762,
+    "longitude": 28.607934,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Complex Cometa”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "JUPITER 2 COMPLEX COMETA"
+  },
+  {
+    "key": "jupiter-3-hotel-capitol",
+    "name": "Jupiter – zona Hotel Capitol",
+    "locality": "Jupiter",
+    "latitude": 43.853098,
+    "longitude": 28.608426,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Hotel Capitol”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "JUPITER 3 HOTEL CAPITOL"
+  },
+  {
+    "key": "jupiter-4-hotel-california",
+    "name": "Jupiter – zona Hotel California",
+    "locality": "Jupiter",
+    "latitude": 43.851315,
+    "longitude": 28.608273,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Hotel California”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "JUPITER 4 HOTEL CALIFORNIA"
+  },
+  {
+    "key": "cap-aurora-i-hotel-opal",
+    "name": "Cap Aurora – zona Hotel Opal",
+    "locality": "Cap Aurora",
+    "latitude": 43.8525,
+    "longitude": 28.6083,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Hotel Opal”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "CAP AURORA I HOTEL OPAL"
+  },
+  {
+    "key": "cap-aurora-ii-hotel-onix",
+    "name": "Cap Aurora – zona Hotel Onix",
+    "locality": "Cap Aurora",
+    "latitude": 43.848875,
+    "longitude": 28.603477,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Hotel Onix”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "CAP AURORA II HOTEL ONIX"
+  },
+  {
+    "key": "cap-aurora-iii-restaurant-pescaresc",
+    "name": "Cap Aurora – zona Restaurant Pescăresc",
+    "locality": "Cap Aurora",
+    "latitude": 43.8478,
+    "longitude": 28.6017,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Restaurant Pescăresc”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "CAP AURORA III RESTAURANT PESCARESC"
+  },
+  {
+    "key": "venus-i-zona-1-restaurant-calipso",
+    "name": "Venus – zona Restaurant Calipso",
+    "locality": "Venus",
+    "latitude": 43.845482,
+    "longitude": 28.600966,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Restaurant Calipso”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "VENUS I ZONA 1 RESTAURANT CALIPSO"
+  },
+  {
+    "key": "venus-i-zona-2-hotel-afrodita",
+    "name": "Venus – zona Hotel Afrodita",
+    "locality": "Venus",
+    "latitude": 43.843328,
+    "longitude": 28.599124,
+    "kind": "zonă de îmbăiere DSP",
+    "coordinateKind": "punct de monitorizare (2022)",
+    "description": "Zonă de îmbăiere identificată în registrul DSP Constanța prin reperul „Hotel Afrodita”.",
+    "source": "https://vechi.dspct.ro/wp-content/uploads/2022/07/5.-A-cincea-recolta-apa-de-imbaiere-11-22.07.2022.pdf",
+    "sourceName": "VENUS I ZONA 2 HOTEL AFRODITA"
+  }
+]
