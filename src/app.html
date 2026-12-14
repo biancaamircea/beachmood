@@ -1,0 +1,27 @@
+<main>
+<section>
+<header><b>≋ Beach<span>Mood</span></b><small>{{status()}}</small></header>
+@if(selected();as b){
+<button (click)="selected.set(null)">← Înapoi la rezultate</button>
+<h1>{{b.name}}</h1>
+<strong>{{b.locality}} · {{b.beachType}}</strong>
+<p>{{b.description}}</p>
+<h3>Atmosferă și facilități</h3>
+@for(t of b.tags;track t){<em>{{t}}</em>} @empty {<p>Fără informații disponibile.</p>}
+<p>Coordonate GPS · {{b.latitude}}, {{b.longitude}}</p>
+<button (click)="reset()">Vezi tot litoralul</button>
+} @else {
+<h1>Alege-ți plaja</h1>
+<input type="search" aria-label="Caută plajă sau localitate" placeholder="Caută plajă sau localitate…" [value]="query()" (input)="search($any($event.target).value)">
+<details open><summary>Filtre · {{filters().length}}</summary>
+@for(f of options;track f){<button class="chip" [attr.aria-pressed]="filters().includes(f)" (click)="toggle(f)">{{f}}</button>}
+</details>
+<header><strong aria-live="polite">{{results().length}} {{results().length===1?'plajă':'plaje'}}</strong><button (click)="reset()">Resetează</button></header>
+@for(b of results();track b){
+<button class="card" (click)="select(b)"><i>☀</i><div>{{b.name}}<sub>{{b.locality}} · {{b.beachType}}</sub></div>↗</button>
+} @empty {<p>Nicio plajă de afișat. Verifică sursa datelor sau resetează filtrele.</p>}
+}
+</section>
+<article><div #mapPanel aria-label="Harta litoralului din județul Constanța"></div>
+@if(message()){<aside role="status">{{message()}}</aside>}</article>
+</main>

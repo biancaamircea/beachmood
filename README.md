@@ -6,27 +6,15 @@ BeachMood este un proiect ISI pentru explorarea plajelor din județul Constanța
 
 [Documentația inițială M0 (PDF)](docs/BeachMood_Documentatie_M0.pdf)
 
-## Pornire locală
-
-Instalează Node.js 24 LTS și deschide un terminal în folderul care conține `package.json`.
-
-```sh
+## M2 • Pornire
+Cu Node 24, deschide PowerShell în folderul cu package.json și rulează
+```
 npm ci
 npm start
 ```
+Deschide http://localhost:4200. Harta necesită internet. Datele demo sunt fictive, inclusiv facilitățile și pozițiile aproximative. Testează „constanta”, apoi resetează și selectează Bar + Fără muzică. Selectează Modern și verifică poziția pe hartă.
 
-Deschide <http://localhost:4200>. Pentru a verifica dacă aplicația se compilează pentru distribuție, rulează `npm run build`.
-
-## Structura proiectului
-
-- `src/` conține pagina de start Angular, cu o hartă interactivă ArcGIS centrată pe litoral. Harta de bază folosește serviciul Esri World Imagery, iar SDK-ul se încarcă de pe js.arcgis.com și necesită internet.
-- `docs/` păstrează exportul documentației M0. Echipa actualizează documentația în Docmost.
-- `angular.json`, `tsconfig.app.json` și fișierele npm configurează compilarea și pornirea aplicației.
-
-## Următorii pași pentru M1
-
-- [ ] Creăm proiectul Firebase și configurăm Cloud Firestore. Verificăm citirea unui document de test din colecția `beaches`.
-- [ ] Alegem o sursă GIS pentru localizarea plajelor. Notăm sursa, condițiile de utilizare și metoda de verificare a coordonatelor.
-- [x] Adăugăm harta de bază cu ArcGIS Maps SDK for JavaScript și configurăm zona Năvodari–Vama Veche.
-
-Planul pentru etapele următoare include filtrarea după preferințe, detalii pentru fiecare plajă, autentificare cu Firebase Authentication, favorite și recenzii.
+## Firestore
+În src/firebase.config.ts completează projectId, apiKey și appId din configurarea web Firebase. Nu introduce chei de service account. Repornește aplicația. Nu se scriu date. Verifică dacă regulile permit vizitatorilor citirea plajelor active și a facilităților publice. Nu deschide accesul la restul bazei.
+În src/data.ts se citesc beaches (active boolean true, latitude și longitude numerice, name, locality, description, beachType conform opțiunilor din src/beaches.ts, musicLevel boolean sau Cu muzică / Fără muzică) și facilities (beachId egal cu ID-ul documentului plajei, câmpuri booleene conform M0). Adaptează conversiile la schema reală. Datele demo se dezactivează când există projectId.
+Autentificarea, favoritele, recenziile și administrarea rămân de implementat.
