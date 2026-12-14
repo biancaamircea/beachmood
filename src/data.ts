@@ -119,9 +119,8 @@ export async function load(user: Profile | null): Promise<Snapshot> {
     const s = read();
     return user ? s : { ...s, favorites: [] };
   }
-  const [places, facilities, reviews, favorites] = await Promise.all([
+  const [places, reviews, favorites] = await Promise.all([
     getDocs(query(collection(db, "beaches"), where("active", "==", true))),
-    getDocs(collection(db, "facilities")),
     getDocs(
       query(collection(db, "reviews"), where("status", "==", "published")),
     ),
@@ -131,6 +130,22 @@ export async function load(user: Profile | null): Promise<Snapshot> {
         )
       : null,
   ]);
+  // Regulile verifică plaja asociată fiecărei facilități.
+  const ids = places.docs.map((place) => place.id);
+  const requests = [];
+  for (let i = 0; i < ids.length; i += 8) {
+    requests.push(
+      getDocs(
+        query(
+          collection(db, "facilities"),
+          where("beachId", "in", ids.slice(i, i + 8)),
+        ),
+      ),
+    );
+  }
+  const facilities = (await Promise.all(requests)).flatMap((group) =>
+    group.docs.map((f) => f.data()),
+  );
   return {
     places: places.docs.flatMap((d) => {
       const {
@@ -150,15 +165,15 @@ export async function load(user: Profile | null): Promise<Snapshot> {
         typeof name !== "string"
       )
         return [];
-      const rows = facilities.docs
-        .map((f) => f.data())
-        .filter((f) => f.beachId === d.id);
+      const rows = facilities.filter((f) => f.beachId === d.id);
+      const music =
+        typeof musicLevel === "string" ? musicLevel.trim().toLowerCase() : "";
       const tags = keys.flatMap((k, i) =>
         rows.some((r) => r[k] === true) ? [options[i + 5]] : [],
       );
-      if (musicLevel === true || musicLevel === options[3])
+      if (musicLevel === true || music === options[3].toLowerCase())
         tags.unshift(options[3]);
-      if (musicLevel === false || musicLevel === options[4])
+      if (musicLevel === false || music === options[4].toLowerCase())
         tags.unshift(options[4]);
       return [
         {
@@ -168,7 +183,15 @@ export async function load(user: Profile | null): Promise<Snapshot> {
           longitude,
           locality: locality || "Localitate necunoscută",
           description: description || "",
-          beachType: beachType || "Tip necunoscut",
+          beachType:
+            options
+              .slice(0, 3)
+              .find(
+                (t) =>
+                  t.toLowerCase() === String(beachType).trim().toLowerCase(),
+              ) ||
+            beachType ||
+            "Tip necunoscut",
           tags,
         },
       ];
